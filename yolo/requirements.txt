@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+numpy
+matplotlib
+seaborn
+pandas
+torch
+torchvision
+fastapi

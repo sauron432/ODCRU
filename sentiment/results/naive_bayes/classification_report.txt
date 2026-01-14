@@ -1,0 +1,11 @@
+Naive Bayes Accuracy: 0.6800
+
+              precision    recall  f1-score   support
+
+    negative       0.94      0.52      0.67        33
+     neutral       0.61      0.78      0.68        50
+    positive       0.67      0.69      0.68        42
+
+    accuracy                           0.68       125
+   macro avg       0.74      0.66      0.68       125
+weighted avg       0.72      0.68      0.68       125

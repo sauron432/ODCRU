@@ -1,0 +1,13 @@
+import os
+
+RANDOM_STATE = 42
+TEST_SIZE = 0.25
+MAX_FEATURES = 3000
+EPOCHS = 100
+BATCH_SIZE = 32
+
+ALPHA = 0.01
+FIT_PRIOR = True
+BASE_RESULTS_DIR = "Results"
+
+os.makedirs(BASE_RESULTS_DIR, exist_ok=True)
