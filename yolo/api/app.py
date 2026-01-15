@@ -25,7 +25,7 @@ async def detect(file: UploadFile = File(...)):
     image = Image.open(io.BytesIO(image_data)).convert("RGB") # decodes raw bytes into a file like object and convert uploaded image into RGB
     image_np = np.array(image) # returns ndarray (height, width , color channel)
     
-    results = model(image_np)
+    results = model(image_np, CONF_THRESHOLD)
     img = results[0].plot() # returns annotated image array of shappe (H, W , 3)
     
     results_image = Image.fromarray(img) # convers image array into PIL image 
